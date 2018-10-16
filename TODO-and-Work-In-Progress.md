@@ -18,8 +18,7 @@ If you have feedback, please don't hesitate to contribute.
 ### Hackathon Organization
 
 * Hackathon organization
-  * [] Review how other Hackathon projects are managed and get inspiration from them, T2TRG -> https://github.com/t2trg/wishi/wiki/Hackathon-Planning 
-  * [] 
+  * Review how other Hackathon projects are managed and get inspiration from them, T2TRG -> https://github.com/t2trg/wishi/wiki/Hackathon-Planning 
 
 * Hackathon
   * Advertize to other people (maybe link to this page, definitely to doc page)
