@@ -1,7 +1,8 @@
-This page maintains a TODO list for 
+This page maintains a TODO list & a list of ongoing work for: 
 1. the organisation of the LPWAN Hackathon at the IETF 
 2. the organisation of open source effort for SCHC (based on Python3 and micropython)
 
+If you have feedback, please don't hesitate to contribute.
 
 *** 
 
