@@ -19,6 +19,14 @@ If you have feedback, please don't hesitate to contribute.
   * [] Review how other Hackathon projects are managed and get inspiration from them, T2TRG -> https://github.com/t2trg/wishi/wiki/Hackathon-Planning 
   * [] 
 
+* Hackathon
+  * Advertize to other people (maybe link to this page, definitely to doc page)
+  * Organize the activities
+    * who can work on what,
+    * how the tests can be made
+  * Organize remote participation
+
+
 ***
 
 ### Open source effort for SCHC
@@ -38,6 +46,11 @@ If you have feedback, please don't hesitate to contribute.
       * local process, (future: defragmenter),  
     * Support of Python3 / micropython / pycom-micropython
 
+* [] Code Infrastructure
+  * create a repository (or start from another repository, like schc-test?)
+  * administrativia (hinting some coding rules, etc.)
+  * test infrastructure (consider F-Interop)
+  * [...]
 
 ### Annex 
 
