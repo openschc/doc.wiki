@@ -13,6 +13,8 @@ If you have feedback, please don't hesitate to contribute.
   2. Design 
   3. Codebase/Ressources
 
+***
+
 ### Hackathon Organization
 
 * Hackathon organization
