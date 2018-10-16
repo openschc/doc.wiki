@@ -25,6 +25,19 @@ If you have feedback, please don't hesitate to contribute.
 
 * Potential related efforts
 
+*  Design
+  * Find a way to put documentation online (with graphs/diagrams etc.)
+  * High level design and algorithms (based on what exists)
+    * Notes: https://github.com/tanupoo/schc-test/blob/master/IMPLEMENT.md 
+  * Define a proposed rule format
+    * Possibly Json based
+  * Software Infrastructure
+    * Different parts: Rule Manager, Compressor/Decompressor, Fragmenter/Defragmenter
+    * Modularity,
+    * Test infrastructure
+      * local process, (future: defragmenter),  
+    * Support of Python3 / micropython / pycom-micropython
+
 
 ### Annex 
 
