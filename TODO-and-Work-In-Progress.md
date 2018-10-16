@@ -2,7 +2,7 @@ This page maintains a TODO list & a list of ongoing work for:
 1. the organisation of the LPWAN Hackathon at the IETF 
 2. the organisation of open source effort for SCHC (based on Python3 and micropython)
 
-If you have feedback, please don't hesitate to contribute.
+Please don't hesitate to contribute!
 
 *** 
 
@@ -11,7 +11,7 @@ If you have feedback, please don't hesitate to contribute.
 * Set-up documentation for 
   1. Hackathon ( https://github.com/openschc/doc/wiki/IETF-103-Hackathon-LPWAN )
   2. Design 
-  3. Codebase/Ressources
+  3. Code base/Ressources ( https://github.com/openschc/doc/wiki/External-Ressources--(Code) )
 
 ***
 
