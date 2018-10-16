@@ -25,7 +25,7 @@ If you have feedback, please don't hesitate to contribute.
 
 * Potential related efforts
 
-*  Design
+* Design
   * Find a way to put documentation online (with graphs/diagrams etc.)
   * High level design and algorithms (based on what exists)
     * Notes: https://github.com/tanupoo/schc-test/blob/master/IMPLEMENT.md 
