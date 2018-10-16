@@ -10,14 +10,22 @@ If you have feedback, please don't hesitate to contribute.
 
 * Hackathon organization
   * [] Review how other Hackathon projects are managed and get inspiration from them, T2TRG -> https://github.com/t2trg/wishi/wiki/Hackathon-Planning 
-
-[..]
+  * [] 
 
 ***
 
-### Open source effort fpor SCHC
+### Open source effort for SCHC
+
+* Potential related efforts
+
+
+### Annex 
 
 * Set up the final name
   * The organisation is named "openschc" (could be OpenSCHC, open-schc, openchic, ...) - for now, rationale = no caps, all letters, no room for error 
 
 [...]
+
+
+
+
