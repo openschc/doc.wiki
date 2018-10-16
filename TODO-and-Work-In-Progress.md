@@ -6,6 +6,13 @@ If you have feedback, please don't hesitate to contribute.
 
 *** 
 
+### Wiki Organization
+
+* Set-up documentation for 
+  1. Hackathon https://github.com/openschc/doc/wiki/IETF-103-Hackathon-LPWAN
+  2. Design 
+  3. Codebase/Ressources
+
 ### Hackathon Organization
 
 * Hackathon organization
