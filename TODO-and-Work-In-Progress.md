@@ -30,7 +30,7 @@ If you have feedback, please don't hesitate to contribute.
 
 ### Open source effort for SCHC
 
-* Potential related efforts
+* Related efforts ( https://github.com/openschc/doc/wiki/External-Ressources--(Code) )
 
 * Design
   * Find a way to put documentation online (with graphs/diagrams etc.)
