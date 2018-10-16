@@ -45,7 +45,7 @@ If you have feedback, please don't hesitate to contribute.
       * local process, (future: defragmenter),  
     * Support of Python3 / micropython / pycom-micropython
 
-* [] Code Infrastructure
+* Code Infrastructure
   * create a repository (or start from another repository, like schc-test?)
   * administrativia (hinting some coding rules, etc.)
   * test infrastructure (consider F-Interop)
