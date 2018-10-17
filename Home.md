@@ -5,5 +5,5 @@ Welcome to the **openschc** wiki!
   * The short/medium term goal is to organize SCHC Hackathons that occur at IETF
   * The long term wish is to have a stable codebase for the SCHC protocol (in Python)
 
-* Current activity (hackathon preparation, coding): ** https://github.com/openschc/doc/wiki/TODO-and-Work-In-Progress **
+* **Current activity (hackathon preparation, coding)**: https://github.com/openschc/doc/wiki/TODO-and-Work-In-Progress
 
