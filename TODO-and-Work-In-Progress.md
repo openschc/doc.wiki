@@ -19,6 +19,9 @@ Please don't hesitate to contribute!
   3. [] Code base/Ressources ( https://github.com/openschc/doc/wiki/External-Ressources--(Code) )
   4. [] Documentation/Ressources
 
+* possible tools:
+  * https://www.draw.io/ 
+
 ***
 
 ### Hackathon Organization
