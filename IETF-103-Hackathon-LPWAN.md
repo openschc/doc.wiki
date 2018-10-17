@@ -15,5 +15,5 @@ View the list of [registered IETF103 Hackathon Attendees](https://www.ietf.org/r
 
 # Tools used in Hackathon
 
+Details on micropython package to be added.
 
-TBD
