@@ -7,7 +7,8 @@ Please don't hesitate to contribute!
 *** 
 
 ### How to contribute
-* [] You can join this github org if you want (by contacting: XXX)
+* [] You can join this github org if you want (by contacting: dominique, laurent or cedric [cedric.adjih at inria.fr]) 
+* [] Issues & pull requests for the code or wiki are also welcome
 
 *** 
 
