@@ -7,7 +7,7 @@ Please don't hesitate to contribute!
 *** 
 
 ### How to contribute
-* [] Join this github org if you want (contact: ...)
+* [] You can join this github org if you want (by contacting: XXX)
 
 *** 
 
