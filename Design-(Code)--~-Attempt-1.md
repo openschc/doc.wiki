@@ -35,5 +35,5 @@ Starting from Laurent's class design, one would get:
 * ``Packet Sniffer``, ``Packet Sender``, ``Orchestrator``, ``LPWAN send``, ``LPWAN receive``, ``bitbuffer``, ... : TBD
 
 ![Diagram, attempt 1](https://raw.githubusercontent.com/wiki/openschc/doc/Design/attempt-1.svg)
-
+(best viewed at 3840x2160 on 43')
 
