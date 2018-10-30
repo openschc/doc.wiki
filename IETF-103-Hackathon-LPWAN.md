@@ -27,7 +27,7 @@ Below are given some objectives, testings, scenarios, etc. already envisioned by
     * FCN: 3 bits 
     * The MIC will be the default MIC specified by the draft.
 
-  * Initial scenario:
+  * **Initial scenario**:
     * One tile of 30 byte will be sent on each fragment (this allows to have a header aligned on a byte boundary)
     * The fragmentation will wait for Ack after the transmission of all fragments. The reassembly has the possibility to send Ack after the reception of a All-1 frag or an Ack request (empty All-0).  
 
