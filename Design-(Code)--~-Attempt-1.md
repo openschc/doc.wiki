@@ -36,7 +36,9 @@ Starting from Laurent's class design, one would get:
 
 ***
 
-The sequence diagram for this design will correspond to what follows (configuration is ignored): 
+The sequence diagram for this design will correspond to what follows. 
+  * Configuration is ignored 
+  * ``SCHC`` corresponds to an orchestrator
 
 ![Diagram, attempt 1](Design/attempt-1.svg)
 
