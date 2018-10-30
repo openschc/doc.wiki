@@ -1,5 +1,5 @@
 # Logistics
-This page is about LPWAN Hackathon Project occuring at the [IETF 103 Hackathon](https://www.ietf.org/how/runningcode/hackathons/103-hackathon/).
+This page is about LPWAN Hackathon Project occurring at the [IETF 103 Hackathon](https://www.ietf.org/how/runningcode/hackathons/103-hackathon/).
 
 Details for our own logistics to be announced.
 
