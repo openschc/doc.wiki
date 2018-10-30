@@ -1,3 +1,7 @@
+# Reference
+
+[draft-hc-17](https://raw.githubusercontent.com/wiki/openschc/doc/draft-ietf-lpwan-ipv6-static-context-hc-17-ref.txt)
+
 # Design for the Algorithms
 
 * How do you select a compression/fragmentation rule?
