@@ -39,6 +39,16 @@ Starting from Laurent's class design, one would get:
 The sequence diagram for this design will correspond to what follows (configuration is ignored): 
 
 ![Diagram, attempt 1](Design/attempt-1.svg)
-(best viewed at 3840x2160 on 43')
 
+(best viewed at 3840x2160 on 43")
 
+***
+
+## Analysis and possible improvements
+
+* One important missing part are the classes related to the Layer2, and the interaction with Layer2:
+  * Layer2 packet size
+  * Possible explicit feedback on lost packets (transmissions opportunities, e.g. LoRa ??)  
+  * **Q:** should one use object composition for Layer2, or inheritance (e.g. http.server subclass of socketserver.TCPServer in Python) ?
+
+* 
