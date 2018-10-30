@@ -1,24 +1,8 @@
-# Design of the code
+## Attempt 1 at designing
 
-***
+The idea is to start from a first design, see advantages/issues, and improve on it with next iteration
 
-## Software Environment
-
-* Language: the code is in Python, targetting:
-  * micropython (for LoPy-type of devices)
-  * Python 3 (on server/desktop) 
-
-* Usage: the main usage of openschc, is expected to be akin to a library, encapsulating the inner protocol details (a model is maybe Python [http.server](https://docs.python.org/3/library/http.server.html) ? )
- * Concurrency: 
-   * The initial design is to have the event loop would be outside the library:
-     * TENTATIVE: Abstracting external scheduler through callbacks
-     * TENTATIVE: maybe provide a asyncio-like interface (uasyncio)
-
-***
-
-## TENTATIVE DESIGN (in construction)
-
-Starting from Laurent's Toutain class design, the classes would be:
+Starting from Laurent's class design, one would get:
 
 * ``RuleManager``
   * Description: Rule manager manage a list of rules both for compression/decompression and Fragmentation/Reassembly
@@ -48,4 +32,8 @@ Starting from Laurent's Toutain class design, the classes would be:
 * ``Defragmentation``
   * Description: state machine that regroups several fragments to form a SCHC packet
 
-* ``Packet Sniffer``, ``Packet Sender``, ``Orchestrator``, ``LPWAN send``, ``LPWAN receive``, ``bitbuffer``
+* ``Packet Sniffer``, ``Packet Sender``, ``Orchestrator``, ``LPWAN send``, ``LPWAN receive``, ``bitbuffer``, ... : TBD
+
+![Diagram, attempt 1](https://raw.githubusercontent.com/wiki/openschc/doc/Design/attempt-1.svg)
+
+
