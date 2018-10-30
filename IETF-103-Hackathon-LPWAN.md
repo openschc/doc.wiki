@@ -3,6 +3,9 @@ This page is about LPWAN Hackathon Project occurring at the [IETF 103 Hackathon]
 
 Details for our own logistics to be announced.
 
+Remember to register to the hackathon: https://www.ietf.org/registration/ietf103/hackathonregistration.py
+
+For other LPWAN activities at IETF 103 see also [LPWAN Summary Meeting at IETF 103](https://datatracker.ietf.org/meeting/103/materials/agenda-103-lpwan-00.txt).
 
 # Resources
 
