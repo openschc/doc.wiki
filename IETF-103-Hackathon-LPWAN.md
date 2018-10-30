@@ -20,12 +20,19 @@ Below are given some objectives, testings, scenarios, etc. already envisioned by
   * The UDP port will be 44048
 
 * **Scenario**: The reference scenario would be with the following:
-  * One tile of 30 byte will be sent on each fragment (this allows to have a header aligned on a byte boundary)
-  * The reference "ACK on error" **SCHC fragmentation parameters** are as follows:
+  * The reference "ACK on error" **SCHC fragmentation parameters** for the Hackathon are:
     * ruleID : 6 bits 
     * DTAG: 2 bits 
     * Window: 5 bits 
     * FCN: 3 bits 
+    * The MIC will be the default MIC specified by the draft.
+
+  * Initial scenario:
+    * One tile of 30 byte will be sent on each fragment (this allows to have a header aligned on a byte boundary)
+    * The fragmentation will wait for Ack after the transmission of all fragments. The reassembly has the possibility to send Ack after the reception of a All-1 frag or an Ack request (empty All-0).  
+
+  * Improved scenario:
+    * In a second step, we will be to send several tiles per fragment.
 
 ***
 
