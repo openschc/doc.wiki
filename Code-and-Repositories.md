@@ -6,8 +6,8 @@ repository.
 | ---------- | -------------- | ------- | ----------- |
 | [schc-hackathon](https://github.com/openschc/schc-hackathon) | hackathon-103 | Meta-repository | See README (e.g. ``make``) |  
 | [openschc](https://github.com/openschc/openschc) | hackathon-103 | Mostly empty for now | _can be automatically cloned from `schc-hackathon`_ | 
-| [micropython](https://github.com/openschc/micropython) | hackathon-103 | | | 
-| schc-test | hackathon-103 | | |
+| [micropython](https://github.com/openschc/micropython) | hackathon-103 | Clone of `micropython` repository | _can be automatically cloned from `schc-hackathon`_ | 
+| schc-test | hackathon-103 | XXX | XXX|
 
 Extra repositories 
 
