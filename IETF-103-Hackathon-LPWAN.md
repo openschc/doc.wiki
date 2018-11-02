@@ -48,7 +48,8 @@ Below are given some objectives, testings, scenarios, etc. already envisioned by
 
 # Tools used in Hackathon
 
-Details on micropython package to be added.
+See: https://github.com/openschc/doc/wiki/Code-and-Repositories 
+
 
 ***
 
