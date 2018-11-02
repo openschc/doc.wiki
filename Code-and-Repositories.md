@@ -17,8 +17,9 @@ For how to "install" (e.g clone), see the [README of schc-hackathon](https://git
 
 After following the [README of schc-hackathon](https://github.com/openschc/schc-hackathon/blob/hackathon103/README.md), the directory structure should be as follows (copied from that README):
 
-|schc-hackathon | this meta-repository|
+|Repository | Content/Purpose |
 |-|-|
+|schc-hackathon | meta-repository|
 |schc-hackathon/openschc | where `openschc` is straighforwardly cloned |
 |schc-hackathon/micropython | where `micropython` is straighforwardly cloned |
 |schc-hackathon/openschc/src | where **code for the "new" openschc will be put** |
