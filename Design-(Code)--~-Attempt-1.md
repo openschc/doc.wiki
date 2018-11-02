@@ -53,4 +53,4 @@ The sequence diagram for this design will correspond to what follows.
   * Possible explicit feedback on lost packets (transmissions opportunities, e.g. LoRa ??)  
   * **Q:** should one use object composition for Layer2, or inheritance (e.g. http.server subclass of socketserver.TCPServer in Python) ?
 
-* 
+* ...
