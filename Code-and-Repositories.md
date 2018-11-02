@@ -22,9 +22,10 @@ After following the [README of schc-hackathon](https://github.com/openschc/schc-
 |-|-|
 |schc-hackathon | meta-repository|
 |schc-hackathon/openschc | where `openschc` is straighforwardly cloned |
-|schc-hackathon/micropython | where `micropython` is straighforwardly cloned |
 |schc-hackathon/openschc/src | where **code for the "new" openschc will be put** |
 |schc-hackathon/openschc/src/schctest | where there is a full copy of **the last version of [schc-test](https://github.com/tanupoo/schc-test)** before hackathon103 with submodules |
+|schc-hackathon/micropython | where `micropython` is straighforwardly cloned |
+|schc-hackathon/micropython-lib | where `micropython-lib` is straighforwardly cloned |
 
 ***
 
