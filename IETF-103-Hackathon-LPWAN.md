@@ -1,6 +1,6 @@
 # Quick links
 
-| Typable link | https://tinyurl.com/lpwan-hackathon103 |
+| Rememberable link | https://tinyurl.com/lpwan-hackathon103 |
 |-|-|
 | Etherpad (live notes) | https://etherpad.tools.ietf.org/p/openschc |
 | Code | https://github.com/openschc/doc/wiki/Code-and-Repositories |
