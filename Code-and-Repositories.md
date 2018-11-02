@@ -1,4 +1,6 @@
 
+For how to "install" (e.g clone), see the [README of schc-hackathon](https://github.com/openschc/schc-hackathon/blob/hackathon103/README.md).
+
 The following repositories are used for the Hackathon (additional, non-used, code is listed in this [wiki page](https://github.com/openschc/doc/wiki/External-Ressources--(Code))) . For simplicity, they have all been put back in the ```openschc```
 organization.
 
@@ -10,7 +12,7 @@ organization.
 | [micropython-lib](https://github.com/openschc/micropython-lib) | hackathon103 | Clone of `micropython-lib` repository | _can be automatically cloned from `schc-hackathon` Makefile_  | 
 | schc-test | the last used, is a [merge of branches](https://github.com/adjih/schc-test/tree/hackathon103) before Hackathon 103  | Soichi's code, basis of previous hackathons 101, 102 |  Now merged `openschc` in branch hackathon103 in subdirectory [``openschc/src/schctest``](https://github.com/openschc/openschc/tree/hackathon103/src/schctest) |
 
-For how to "install" (e.g clone), see the [README of schc-hackathon](https://github.com/openschc/schc-hackathon/blob/hackathon103/README.md).
+
 
 ***
 
