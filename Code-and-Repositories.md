@@ -1,6 +1,6 @@
 
 The following repositories are used for the Hackathon. For simplicity, they have all been put back in the ```openschc```
-repository.
+organization.
 
 | Repository | Default Branch | Content | How to use |
 | ---------- | -------------- | ------- | ----------- |
@@ -8,6 +8,23 @@ repository.
 | [openschc](https://github.com/openschc/openschc) | hackathon103 | Mostly empty for now | _can be automatically cloned from `schc-hackathon`_ | 
 | [micropython](https://github.com/openschc/micropython) | hackathon103 | Clone of `micropython` repository | _can be automatically cloned from `schc-hackathon`_ | 
 | schc-test | latest used, is [merge of branches](https://github.com/adjih/schc-test/tree/hackathon103) before Hackathon 103  | - |  Now imported in [openschc branch ``with-all-schctest``](https://github.com/openschc/openschc/tree/with-all-schctest) |
+
+For how to "install" (e.g clone), see the [README of schc-hackathon](https://github.com/openschc/schc-hackathon/blob/hackathon103/README.md).
+
+***
+
+## Directory tree
+
+After following the [README of schc-hackathon](https://github.com/openschc/schc-hackathon/blob/hackathon103/README.md), the directory structure should be as follows (copied from that README):
+
+|schc-hackathon | this meta-repository|
+|-|-|
+|schc-hackathon/openschc | where `openschc` is straighforwardly cloned |
+|schc-hackathon/micropython | where `micropython` is straighforwardly cloned |
+|schc-hackathon/openschc/src | where **code for the "new" openschc will be put** |
+|schc-hackathon/openschc/src/schctest | where there is a full copy of **the last version of [schc-test](https://github.com/tanupoo/schc-test)** before hackathon103 with submodules |
+
+***
 
 Extra repositories 
 
