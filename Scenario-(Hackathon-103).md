@@ -1,0 +1,1 @@
+![-](Design/simple-scenario-sequence.svg)
