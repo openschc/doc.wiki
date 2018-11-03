@@ -40,5 +40,23 @@ The latest draft in Oct 2018 was [draft-hc-17](https://raw.githubusercontent.com
 
 ***
 
+# Fragmenter algorithm
 
+* First the packet is cut a list of tiles same size  (according to Layer2)
+* Each tile is assigned a an unique (tile number, window number) according to window size (XXX: draft )
+
+* Data structures:
+  * List of tiles that need to be sent (List1)
+  * List of tiles that have been sent but not acknowledged (List2) <- not necessary?
+  * [(window number, tile number, tile), .... ] -> datatructure in List1 and List2
+
+
+* Running:
+  * when the fragmenter decides to send a SCHC fragment message:
+     * it needs to decide the maximum number of tiles according to Layer2 current MTU
+     * it needs to decide which tiles to send -> N. Simple algorithm:
+       * take the "first" tile that need to be sent from (List1)
+       * compute the "last" tile that is useful to be sent in the MTU (i.e. the last one in List1 and within N)
+    
+  * after all-1, schc-ack request
 
