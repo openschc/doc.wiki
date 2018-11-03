@@ -15,7 +15,7 @@ Details for our own logistics to be announced.
 
 Remember to register to the hackathon: https://www.ietf.org/registration/ietf103/hackathonregistration.py
 
-For other LPWAN activities at IETF 103 see also [LPWAN Summary Meeting](https://datatracker.ietf.org/meeting/103/materials/agenda-103-lpwan-00.txt).
+For other LPWAN activities at IETF 103 see also the [IETF103 LPWAN meeting agenda](https://datatracker.ietf.org/meeting/103/materials/agenda-103-lpwan-00.txt).
 
 ***
 
@@ -47,7 +47,7 @@ Below are given some objectives, testings, scenarios, etc. already envisioned by
       - an All-1 SCHC Fragment
       - or a SCHC ACK REQuest (previously known as "empty All-0").  
 
-  * Improved scenario:
+  * Advanced scenario:
     * In a second step, we will send several tiles per SCHC Fragment message.
 
 ***
