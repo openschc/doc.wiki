@@ -74,11 +74,10 @@ The latest draft in Oct 2018 was [draft-hc-17](https://raw.githubusercontent.com
     * get a list of tiles (with window number and tile number) and put in List1 (and List2 ???)
   * if it is an all-1
     * store the pending MIC + bytes-after-MIC
-    * check if (window number, tile number) in List1 are contiguous
+    * check if (window number, tile number) in List1 are contiguous (algo:  take window size, and last window number from all-1 message; and check if something is missing)
       * if true: try to check the MIC
          * if MIC OK -> next step, everything fine
          * if MIC not OK -> see the draft (send ACK)
       * if false:
-         * see the drafy (send ACK)
-   * 
-
+         * see the draft (send ACK)
+ 
