@@ -57,6 +57,12 @@ The latest draft in Oct 2018 was [draft-hc-17](https://raw.githubusercontent.com
      * it needs to decide which tiles to send -> N. Simple algorithm:
        * take the "first" tile that need to be sent from (List1)
        * compute the "last" tile that is useful to be sent in the MTU (i.e. the last one in List1 and within N)
+    * 
+  * Q: can the all-1 be sent with tile or not? 
+     * when there is still an unique tile to send, and there is enough room for MIC + the remaining tile -> send with a tile
     
-  * after all-1, schc-ack request
+
+
+## Reassembler side:
+
 
