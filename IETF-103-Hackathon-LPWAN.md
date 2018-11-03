@@ -5,7 +5,7 @@
 | Etherpad (live notes) | https://etherpad.tools.ietf.org/p/openschc |
 | Code | https://github.com/openschc/doc/wiki/Code-and-Repositories |
 | Tasks | https://github.com/openschc/doc/projects/1 |
-|... | ... |
+| Scenario | Initial [diagrams](https://raw.githubusercontent.com/wiki/openschc/doc/Design/simple-scenario-sequence.svg?sanitize=true) |
 
 
 # Logistics
