@@ -29,20 +29,26 @@ Below are given some objectives, testings, scenarios, etc. already envisioned by
   * For interoperability (or just interacting with fellow participantS), one participant would set up and UDP receiver (defragmenter), and another would send UDP packets.
   * The UDP port will be 44048
 
-* **Scenario**: The reference scenario would be with the following:
+* **Scenario**: The reference scenario will be as follows:
   * The reference "ACK on error" **SCHC fragmentation parameters** for the Hackathon are:
     * ruleID : 6 bits 
     * DTAG: 2 bits 
     * Window: 5 bits 
-    * FCN: 3 bits 
+    * FCN: 3 bits
+    * the above parameters allow having a header aligned on byte boundaries
+    * MAX_WIND_FCN: 6
+    * tile size: 30 bytes
     * The MIC will be the default MIC specified by the draft.
 
-  * **Initial scenario**:
-    * One tile of 30 byte will be sent on each fragment (this allows to have a header aligned on a byte boundary)
-    * The fragmentation will wait for Ack after the transmission of all fragments. The reassembly has the possibility to send Ack after the reception of a All-1 frag or an Ack request (empty All-0).  
+  * **First scenario**:
+    * Each SCHC Fragment message carries exactly one tile. 
+    * The fragment sender will expect SCHC ACKs after the transmission of all SCHC Fragments.
+    * The fragment receiver (i.e. reassembler) is allowed to send SCHC ACKs after the reception of:
+      - an All-1 SCHC Fragment
+      - or a SCHC ACK REQuest (previously known as "empty All-0").  
 
   * Improved scenario:
-    * In a second step, we will be to send several tiles per fragment.
+    * In a second step, we will send several tiles per SCHC Fragment message.
 
 ***
 
