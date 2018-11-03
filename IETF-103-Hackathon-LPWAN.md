@@ -42,7 +42,7 @@ Below are given some objectives, testings, scenarios, etc. already envisioned by
 
   * **First scenario**:
     * Each SCHC Fragment message carries exactly one tile. 
-    * The fragment sender will expect SCHC ACKs after the transmission of all SCHC Fragments.
+    * The fragment sender will only expect SCHC ACKs after the transmission of all the SCHC Fragments, or after it sends a SCHC ACK REQ.
     * The fragment receiver (i.e. reassembler) is allowed to send SCHC ACKs after the reception of:
       - an All-1 SCHC Fragment
       - or a SCHC ACK REQuest (previously known as "empty All-0").  
