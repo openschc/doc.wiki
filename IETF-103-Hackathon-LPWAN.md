@@ -6,7 +6,7 @@
 | Code | https://github.com/openschc/doc/wiki/Code-and-Repositories |
 | Tasks | https://github.com/openschc/doc/projects/1 |
 | Scenario | Initial [Diagrams](https://raw.githubusercontent.com/wiki/openschc/doc/Design/simple-scenario-sequence.svg?sanitize=true) describing scenario and code structure |
-
+| Draft -hc17 | [schc draft 17](https://raw.githubusercontent.com/wiki/openschc/doc/draft-ietf-lpwan-ipv6-static-context-hc-17-ref.txt) |
 
 # Logistics
 This page is about LPWAN Hackathon Project occurring at the [IETF 103 Hackathon](https://www.ietf.org/how/runningcode/hackathons/103-hackathon/).
