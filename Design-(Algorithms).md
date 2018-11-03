@@ -64,4 +64,13 @@ The latest draft in Oct 2018 was [draft-hc-17](https://raw.githubusercontent.com
 
 ## Reassembler side:
 
+* Data structures:
+  * List of tiles (List1) : [(window number, tile number, tile), ... ]
+  * List of windows (List2)
+  * pending MIC + after-MIC
+
+* When receiving a SCHC fragment message:
+  * if it is not an all-1
+    * get a list of tiles (with window number and tile number)
+  * 
 
