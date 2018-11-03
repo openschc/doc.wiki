@@ -66,11 +66,19 @@ The latest draft in Oct 2018 was [draft-hc-17](https://raw.githubusercontent.com
 
 * Data structures:
   * List of tiles (List1) : [(window number, tile number, tile), ... ]
-  * List of windows (List2)
-  * pending MIC + after-MIC
+  * List of windows (List2) ???
+  * pending MIC + bytes-after-MIC
 
 * When receiving a SCHC fragment message:
   * if it is not an all-1
-    * get a list of tiles (with window number and tile number)
-  * 
+    * get a list of tiles (with window number and tile number) and put in List1 (and List2 ???)
+  * if it is an all-1
+    * store the pending MIC + bytes-after-MIC
+    * check if (window number, tile number) in List1 are contiguous
+      * if true: try to check the MIC
+         * if MIC OK -> next step, everything fine
+         * if MIC not OK -> see the draft (send ACK)
+      * if false:
+         * see the drafy (send ACK)
+   * 
 
