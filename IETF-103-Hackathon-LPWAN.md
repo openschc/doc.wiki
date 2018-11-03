@@ -26,7 +26,7 @@ Below are given some objectives, testings, scenarios, etc. already envisioned by
 * **Objective**: one primary objective is to test the revised fragmentation mode with **ACK-on-error** introduced in SCHC draft-17. 
 
 * **Testing**: the test will be primarily on through exchanging UDP packets. 
-  * For interoperability (or just interacting with fellow participantS), one participant would set up and UDP receiver (defragmenter), and another would send UDP packets.
+  * For interoperability (or just interacting with fellow participants), one participant would set up a UDP receiver (defragmenter), and another would send UDP packets.
   * The UDP port will be 44048
 
 * **Scenario**: The reference scenario will be as follows:
