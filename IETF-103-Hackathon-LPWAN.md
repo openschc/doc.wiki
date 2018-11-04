@@ -39,13 +39,14 @@ Below are given some objectives, testings, scenarios, etc. already envisioned by
     * MAX_WIND_FCN: 6
     * tile size: 30 bytes
     * The MIC will be the default MIC specified by the draft.
+    * The L2 Word is one byte.
 
   * **First scenario**:
     * Each SCHC Fragment message carries exactly one tile. 
-    * The fragment sender will only expect SCHC ACKs after the transmission of all the SCHC Fragments, or after it sends a SCHC ACK REQ.
-    * The fragment receiver (i.e. reassembler) is allowed to send SCHC ACKs after the reception of:
+    * The fragment sender will only expect a SCHC ACK after it transmits an All-1 SCHC Fragment or after it transmits a SCHC ACK REQ. It will expect at most one SCHC ACK in either of those circumstances.
+    * The fragment receiver (i.e. reassembler) is allowed to send at most one SCHC ACK after the reception of:
       - an All-1 SCHC Fragment
-      - or a SCHC ACK REQuest (previously known as "empty All-0").  
+      - or a SCHC ACK REQ.  
 
   * Advanced scenario:
     * In a second step, we will send several tiles per SCHC Fragment message.
