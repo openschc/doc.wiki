@@ -2,7 +2,7 @@
 
 The latest draft in Oct 2018 was [draft-hc-17](https://raw.githubusercontent.com/wiki/openschc/doc/draft-ietf-lpwan-ipv6-static-context-hc-17-ref.txt)
 
-This algorithm is for the IETF103 Hackathon code (i.e. ACK-on-Error mode and Profile as defined [here](https://github.com/openschc/doc/wiki/IETF-103-Hackathon-LPWAN)).
+This algorithm is for the IETF103 Hackathon code (i.e. ACK-on-Error mode, Profile and First Scenario as defined [here](https://github.com/openschc/doc/wiki/IETF-103-Hackathon-LPWAN)).
 
 ***
 
@@ -44,11 +44,11 @@ This algorithm is for the IETF103 Hackathon code (i.e. ACK-on-Error mode and Pro
 # Fragmenter algorithm
 
 * First the packet is cut a list of tiles same size  (according to Layer2)
-* Each tile is assigned a unique t-uple (tile number, window number) as described in the [-17 draft](https://tools.ietf.org/html/draft-ietf-lpwan-ipv6-static-context-hc-17#section-8.4.3), ACK-on-Error mode.
+* Each tile is assigned a unique tuple (tile number, window number) as described in the [-17 draft](https://tools.ietf.org/html/draft-ietf-lpwan-ipv6-static-context-hc-17#section-8.4.3), ACK-on-Error mode.
 
 * Data structures:
   * List of tiles that need to be sent (List1)
-  * List of tiles that have been sent but not acknowledged (List2) <- not necessary?
+  * List of tiles that have been sent but not acknowledged (List2) <- not necessary? Comment by DB: I think it is not necessary. Tiles belonging to windows that are entirely received will never be acknowledged.
   * [(window number, tile number, tile), .... ] -> datatructure in List1 and List2
 
 
@@ -60,7 +60,8 @@ This algorithm is for the IETF103 Hackathon code (i.e. ACK-on-Error mode and Pro
        * compute the "last" tile that is useful to be sent in the MTU (i.e. the last one in List1 and within N)
      * Q: can the all-1 be sent with tile or not? 
        * when there is still an unique tile to send, and there is enough room for MIC + the remaining tile -> send with a tile
-    
+  * comment by DB: how are ACKs taken into account? I guess List1 is updated with tiles that are reported missing at the receiver.
+  * comment by DB: what is the termination condition?   
 
 
 ## Reassembler side:
