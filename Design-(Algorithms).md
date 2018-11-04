@@ -2,6 +2,7 @@
 
 The latest draft in Oct 2018 was [draft-hc-17](https://raw.githubusercontent.com/wiki/openschc/doc/draft-ietf-lpwan-ipv6-static-context-hc-17-ref.txt)
 
+This algorithm is for the IETF103 Hackathon code (i.e. ACK-on-Error mode and Profile as defined [here](https://github.com/openschc/doc/wiki/IETF-103-Hackathon-LPWAN)).
 
 ***
 
@@ -43,7 +44,7 @@ The latest draft in Oct 2018 was [draft-hc-17](https://raw.githubusercontent.com
 # Fragmenter algorithm
 
 * First the packet is cut a list of tiles same size  (according to Layer2)
-* Each tile is assigned a an unique (tile number, window number) according to window size (XXX: draft )
+* Each tile is assigned a unique t-uple (tile number, window number) as described in the [-17 draft](https://tools.ietf.org/html/draft-ietf-lpwan-ipv6-static-context-hc-17#section-8.4.3), ACK-on-Error mode.
 
 * Data structures:
   * List of tiles that need to be sent (List1)
