@@ -65,6 +65,8 @@ See: https://github.com/openschc/doc/wiki/Code-and-Repositories
 * Laurent Toutain (locally): inspirational guru, architect
 * Cedric Adjih (locally): architect, lead developper
 * Dominique Barthel (locally): draft exegete, tester
+* Shoichi Sakane (locally): architect, lead developper
+* Thongghai Chuachan (locally): developper
 
 View the list of [registered IETF103 Hackathon Attendees](https://www.ietf.org/registration/ietf103/hackathonattendance.py?sortkey=3&login=)
 
