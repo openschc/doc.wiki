@@ -63,8 +63,8 @@ See: https://github.com/openschc/doc/wiki/Code-and-Repositories
 
 ## People's role in the SCHC work session at the IETF103 Hackathon
 * Laurent Toutain (locally): inspirational guru, architect
-* Cedric Adjih (locally): architect, lead developper
 * Dominique Barthel (locally): draft exegete, tester
+* Cedric Adjih (locally): architect, developper
 * Shoichi Sakane (locally): architect, lead developper
 * Thongghai Chuachan (locally): developper
 
