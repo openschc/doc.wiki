@@ -2,18 +2,23 @@
 
 | Rememberable link | https://tinyurl.com/lpwan-hackathon103 |
 |-|-|
-| Etherpad (live notes) | https://etherpad.tools.ietf.org/p/openschc |
-| Code | https://github.com/openschc/doc/wiki/Code-and-Repositories |
-| Tasks | https://github.com/openschc/doc/projects/1 |
-| Scenario | Initial [Diagrams](https://raw.githubusercontent.com/wiki/openschc/doc/Design/simple-scenario-sequence.svg?sanitize=true) describing scenario and code structure |
+| openschc code | https://github.com/openschc/openschc |
+| Other SCHC code | https://github.com/openschc/doc/wiki/Code-and-Repositories |
+| Tasks (old) | https://github.com/openschc/doc/projects/1 |
+| Scenario (initial one) | Initial [Diagrams](https://raw.githubusercontent.com/wiki/openschc/doc/Design/simple-scenario-sequence.svg?sanitize=true) describing scenario and code structure |
 | Draft -hc17 | [schc draft 17](https://raw.githubusercontent.com/wiki/openschc/doc/draft-ietf-lpwan-ipv6-static-context-hc-17-ref.txt) |
+| Etherpad (live notes) | https://etherpad.tools.ietf.org/p/openschc (not used) |
+
+# Post-Hackathon write-up
+
+* [PDF version of the final presentation](https://raw.githubusercontent.com/wiki/openschc/doc/hackathon-presentation-LPWAN.pdf)
 
 # Logistics
-This page is about LPWAN Hackathon Project occurring at the [IETF 103 Hackathon](https://www.ietf.org/how/runningcode/hackathons/103-hackathon/).
+This page was about LPWAN Hackathon Project occurring at the [IETF 103 Hackathon](https://www.ietf.org/how/runningcode/hackathons/103-hackathon/).
 
-Details for our own logistics to be announced.
+~Details for our own logistics to be announced.~
 
-Remember to register to the hackathon: https://www.ietf.org/registration/ietf103/hackathonregistration.py
+~Remember to register to the hackathon: https://www.ietf.org/registration/ietf103/hackathonregistration.py~
 
 For other LPWAN activities at IETF 103 see also the [IETF103 LPWAN meeting agenda](https://datatracker.ietf.org/meeting/103/materials/agenda-103-lpwan-00.txt).
 
